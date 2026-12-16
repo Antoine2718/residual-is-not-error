@@ -1,4 +1,4 @@
-# residual-is-not-error
+# Residual is not error
 
 **PINNs vs. classical solvers on 2D incompressible Navier-Stokes: a comparison we aim to make fair.**
 
